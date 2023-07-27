@@ -1,0 +1,1 @@
+Tälle sivulle tulee Ceepos-kassaliittymän käyttöönotto-ohje.
