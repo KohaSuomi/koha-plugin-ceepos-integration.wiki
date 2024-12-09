@@ -6,7 +6,7 @@ Kaikki käytössä olevat kassat pitää määrittää Ceepos-liitännäiseen. M
 
 ![kuva](https://github.com/user-attachments/assets/3132d6ef-25e2-492d-be14-4d7c905cc2b6)
 
-* Ensin kirjaston tunnus ja kaksoipiste esim. OUPE:
+* Ensin kirjaston tunnus ja kaksoispiste esim. OUPE:
 * sen alle kaikki maksutyypit hipsuissa ja niiden vastine Ceepos-kassajärjestelmässä. Muista lisätä näille riveille välilyönti rivin alkuun.
 
 Esim.
